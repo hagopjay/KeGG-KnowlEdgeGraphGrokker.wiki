@@ -1,6 +1,6 @@
-Welcome to the KnowlEdgeGraph wiki!
+Welcome to the KeGG KnowlEdgeGraphGrokking wiki!
 
-
+# We pursue Robust, #Scalable #Architectures, and #Enterprise-Grade #Pipelines w HIGH #Reliabilities. 
 
 
 ![system_architecture](https://github.com/user-attachments/assets/3e747a64-7683-4065-ba89-a9cb5e54e7e5)
@@ -11,6 +11,7 @@ _____
 ![EoE_Anthropic_Convergence_Map](https://github.com/user-attachments/assets/29ee95f8-3aae-40e5-b070-797549c6087f)
 
 ...
-Robust, scalable architectures , Enterprise-grade Pipelines w HIGH reliabilities. 
-List of Licenses underlying usages/copyrights/acknowledgements. 
+
+
+List of #Licenses underlying usages/#copyrights/acknowledgements. 
 
