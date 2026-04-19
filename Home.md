@@ -11,5 +11,6 @@ _____
 ![EoE_Anthropic_Convergence_Map](https://github.com/user-attachments/assets/29ee95f8-3aae-40e5-b070-797549c6087f)
 
 ...
-<img width="451" height="447" alt="1776528601847" src="https://github.com/user-attachments/assets/8c7a3767-27ac-40bb-9038-b771138c0438" />
+Robust, scalable architectures , Enterprise-grade Pipelines w HIGH reliabilities. 
+List of Licenses underlying usages/copyrights/acknowledgements. 
 
